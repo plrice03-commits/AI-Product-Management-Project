@@ -7,7 +7,7 @@ The two sites show how the designs have progressed:
 | Site | What it is | Live link | Code |
 | --- | --- | --- | --- |
 | **Basin & Bean Coffee Co.** (Lab 12) | A one-page site for a Salt Lake City coffee shop | https://ai-product-management-project.vercel.app | repo root: `index.html`, `styles.css`, `script.js` |
-| **Diamond Co.** (final prototype) | A multi-page store for a lab-grown diamond jeweler, with a holiday sale countdown, shape filter, appointment booking and order requests | _Vercel link added once deployed_ | [`diamond-co/`](diamond-co/) |
+| **Diamond Co.** (final prototype) | A multi-page store for a lab-grown diamond jeweler, with a holiday sale countdown, shape filter, appointment booking and order requests | https://diamond-co-demo.vercel.app | [`diamond-co/`](diamond-co/) |
 
 ## How it's built
 
