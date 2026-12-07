@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Order | Diamond Co., Salt Lake City</title>
+  <meta name="description" content="Send an order request to Diamond Co. We confirm availability before any payment.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="announce"></div>
+  <div id="header"></div>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow">Order request</p>
+        <h1 class="h1" style="margin-bottom:48px">Almost <em>yours.</em></h1>
+        <div class="split" style="grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start">
+          <aside class="summary" id="order-summary"></aside>
+
+          <div class="form-card">
+            <form id="checkout-form" novalidate>
+              <div class="field"><label for="full_name">Full name</label><input id="full_name" name="full_name" autocomplete="name"></div>
+              <div class="two">
+                <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+                <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+              </div>
+              <div class="field"><label for="ring_size">Ring size (if known)</label><input id="ring_size" name="ring_size" placeholder="e.g. 6.5"></div>
+              <div class="field">
+                <span class="label">Pickup or shipping</span>
+                <div class="toggle">
+                  <button type="button" class="active" data-value="pickup">Pick up in Salt Lake City</button>
+                  <button type="button" data-value="ship">Ship to me</button>
+                </div>
+                <input type="hidden" name="delivery" value="pickup">
+              </div>
+              <div class="field"><label for="notes">Notes</label><textarea id="notes" name="notes" placeholder="Engraving, metal preference, timing…"></textarea></div>
+              <p class="form-error" role="alert"></p>
+              <button class="btn block" type="submit">Place order request</button>
+              <p class="form-note">Demo site: no payment is taken and nothing you enter is sent or stored.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>

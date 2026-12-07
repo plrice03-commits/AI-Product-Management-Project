@@ -1,8 +1,26 @@
-# Basin & Bean Coffee Co. (Demo Site)
+# AI Product Management Project: Demo Sites
 
-A mock website for a fictional Salt Lake City coffee shop. It's a sample of the kind of small-business site **Edward Palmquist Web Design** builds and sells. Made for IS 4496 (AI Product Management), Lab 12.
+Sample small-business websites showing the kind of site **Edward Palmquist Web Design** builds and sells. Made for IS 4496 (AI Product Management). Both businesses are fictional.
 
-- Static HTML, CSS and JS with no build step
-- Deployed on Vercel straight from this GitHub repo. Every push to `main` redeploys.
+The two sites show how the designs have progressed:
 
-Files: `index.html`, `styles.css`, `script.js`.
+| Site | What it is | Live link | Code |
+| --- | --- | --- | --- |
+| **Basin & Bean Coffee Co.** (Lab 12) | A one-page site for a Salt Lake City coffee shop | https://ai-product-management-project.vercel.app | repo root: `index.html`, `styles.css`, `script.js` |
+| **Diamond Co.** (final prototype) | A multi-page store for a lab-grown diamond jeweler, with a holiday sale countdown, shape filter, appointment booking and order requests | _Vercel link added once deployed_ | [`diamond-co/`](diamond-co/) |
+
+## How it's built
+
+- Static HTML, CSS and JS with no build step.
+- Each site is its own Vercel project deployed from this GitHub repo. Every push to `main` redeploys both.
+  - Basin & Bean: Vercel root directory is the repo root.
+  - Diamond Co.: Vercel root directory is `diamond-co`.
+- Diamond Co.'s forms are demo-only: they show a confirmation, but nothing is sent or stored and no payment is taken.
+
+## Run locally
+
+Open any `.html` file in a browser, or serve a folder:
+
+```
+python -m http.server 8000 --directory diamond-co
+```

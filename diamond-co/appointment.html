@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private Appointment | Diamond Co., Salt Lake City</title>
+  <meta name="description" content="Request a private appointment at the Diamond Co. studio in Salt Lake City. See lab-grown diamonds in person with no obligation.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="announce"></div>
+  <div id="header"></div>
+
+  <main>
+    <section class="section">
+      <div class="wrap split" style="align-items:start">
+        <div>
+          <p class="eyebrow">Private appointment</p>
+          <h1 class="h1">A little time.<br><em>All about you.</em></h1>
+          <p class="lead">See the diamonds in person, try on different settings, and compare metal colors side by side. During the Holiday Edit, every appointment includes the gift tier your piece qualifies for.</p>
+          <dl class="details" style="margin-top:40px">
+            <div><dt>Where</dt><dd>Private studio · Salt Lake City, Utah</dd></div>
+            <div><dt>When</dt><dd>Tuesday through Saturday, by appointment</dd></div>
+            <div><dt>How long</dt><dd>About 60 minutes</dd></div>
+            <div><dt>Cost</dt><dd>Nothing. No obligation to buy</dd></div>
+          </dl>
+        </div>
+
+        <div class="form-card">
+          <form id="appointment-form" novalidate>
+            <div class="field"><label for="full_name">Your name</label><input id="full_name" name="full_name" autocomplete="name"></div>
+            <div class="two">
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+              <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+            </div>
+            <div class="two">
+              <div class="field"><label for="preferred_date">Preferred date</label><input id="preferred_date" name="preferred_date" type="date"></div>
+              <div class="field"><label for="preferred_time">Time of day</label>
+                <select id="preferred_time" name="preferred_time">
+                  <option>Morning (10am – 12pm)</option>
+                  <option>Afternoon (12pm – 4pm)</option>
+                  <option>Evening (4pm – 7pm)</option>
+                </select>
+              </div>
+            </div>
+            <div class="field"><label for="interest">I'm interested in</label>
+              <select id="interest" name="interest">
+                <option>Engagement ring</option>
+                <option>Wedding bands</option>
+                <option>Fine jewelry</option>
+                <option>A Holiday Edit piece</option>
+                <option>A gift</option>
+              </select>
+            </div>
+            <div class="field"><label for="piece">A specific piece (optional)</label><input id="piece" name="piece" placeholder="e.g. Oval Solitaire"></div>
+            <div class="field"><label for="message">Anything we should know?</label><textarea id="message" name="message" placeholder="Budget, ring size, who is coming…"></textarea></div>
+            <p class="form-error" role="alert"></p>
+            <button class="btn block" type="submit">Request appointment</button>
+            <p class="form-note">Demo site: nothing you enter here is sent or stored.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
